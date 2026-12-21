@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+/* ===== Basic Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at 50% 10%, #292044 0%, transparent 45%),
+        #0f0f1a;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+    letter-spacing: 0.2px;
+    overflow-x: hidden;
+}
+
+/* ===== Navigation ===== */
+header {
+    padding: 20px 8%;
+    background: rgba(23, 19, 38, 0.9);
+    border-bottom: 1px solid rgba(196, 181, 253, 0.12);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #ff9b54;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #e5e0f2;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff9bce;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    text-align: center;
+    padding: 125px 20px 110px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero .tag {
+    color: #ff9bce;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #c4b5fd;
+    text-shadow: 0 0 25px rgba(167, 139, 250, 0.3);
+}
+
+.hero h2 {
+    color: #ff9b54;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #d1cde0;
+    margin-bottom: 15px;
+}
+
+.hero .quote {
+    color: #ffb6d5;
+    font-style: italic;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 30px;
+    background: linear-gradient(135deg, #ff9b54, #ff79aa);
+    color: #171326;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(255, 155, 206, 0.3);
+}
+
+/* ===== General Sections ===== */
+section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 75px 30px;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    color: #c4b5fd;
+}
+
+section p {
+    margin-bottom: 18px;
+    color: #d1cde0;
+}
+
+/* ===== About ===== */
+#about {
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+#about p {
+    max-width: 850px;
+    font-size: 16px;
+}
+
+/* ===== Tech Stack ===== */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span {
+    padding: 12px 22px;
+    background: #211b35;
+    color: #e4d9ff;
+    border: 1px solid #59447d;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.skills span:hover {
+    transform: translateY(-5px);
+    border-color: #ff9bce;
+    box-shadow: 0 5px 20px rgba(255, 155, 206, 0.15);
+}
+
+/* ===== Project Cards ===== */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    padding: 25px;
+    background: linear-gradient(145deg, #211b35, #171326);
+    border: 1px solid rgba(196, 181, 253, 0.2);
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff9bce;
+    box-shadow: 0 10px 30px rgba(167, 139, 250, 0.15);
+}
+
+.project-card h3 {
+    color: #ffad75;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.project-card p {
+    color: #d1cde0;
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.project-card b {
+    color: #c4b5fd;
+}
+
+/* ===== Ninja Way ===== */
+.ninja {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background: linear-gradient(135deg, #211b35, #302044);
+    border-top: 1px solid rgba(255, 155, 206, 0.2);
+    border-bottom: 1px solid rgba(255, 155, 206, 0.2);
+}
+
+.ninja p {
+    font-style: italic;
+    color: #ffb6d5;
+}
+
+/* ===== Contact ===== */
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    display: inline-block;
+    margin: 8px;
+    padding: 11px 22px;
+    color: #ffffff;
+    background: #211b35;
+    border: 1px solid #59447d;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+#contact a:hover {
+    color: #ffb6d5;
+    border-color: #ff9bce;
+    transform: translateY(-4px);
+}
+
+/* ===== Footer ===== */
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #171326;
+    border-top: 1px solid rgba(196, 181, 253, 0.12);
+}
+
+footer p {
+    color: #c4b5fd;
+    font-size: 14px;
+}
+
+/* ===== Mobile Responsive ===== */
+@media (max-width: 700px) {
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 85px 18px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    section {
+        padding: 55px 20px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}/* ===== Cherry Blossom Petals ===== */
+
+#petal-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.petal {
+    position: absolute;
+    top: -30px;
+    width: 13px;
+    height: 18px;
+    background: linear-gradient(135deg, #ffd6e7, #ff8fbd);
+    border-radius: 100% 0 100% 0;
+    opacity: 0.75;
+    animation: petalFall linear infinite;
+}
+
+@keyframes petalFall {
+    0% {
+        transform: translate3d(0, -30px, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(45px, 50vh, 0) rotate(180deg);
+    }
+    100% {
+        transform: translate3d(-35px, 110vh, 0) rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .petal {
+        animation: none;
+        display: none;
+    }
+}/* ===== Profile Photo Styling ===== */
+
+.profile-photo {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #c4b5fd;
+    box-shadow:
+        0 0 20px rgba(196, 181, 253, 0.5),
+        0 0 40px rgba(255, 155, 206, 0.3);
+    margin-bottom: 25px;
+    transition: transform 0.4s ease;
+}/* Rotating Ninja Energy Ring */
+
+.hero {
+    position: relative;
+}
+
+.profile-photo {
+    position: relative;
+    z-index: 2;
+    outline: 3px solid transparent;
+    box-shadow:
+        0 0 15px #c084fc,
+        0 0 30px #a855f7,
+        0 0 50px rgba(192, 132, 252, 0.5);
+    animation: ninjaGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes ninjaGlow {
+    from {
+        box-shadow:
+            0 0 15px #c084fc,
+            0 0 30px #a855f7;
+    }
+    to {
+        box-shadow:
+            0 0 25px #ec4899,
+            0 0 45px #a855f7,
+            0 0 65px #c084fc;
+    }
+}
+
+.profile-photo:hover {
+    transform: scale(1.06);
+}
