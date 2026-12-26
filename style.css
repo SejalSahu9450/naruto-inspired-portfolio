@@ -384,4 +384,74 @@ footer p {
 
 .profile-photo:hover {
     transform: scale(1.06);
+}/* ===== Naruto Rotating Energy Ring ===== */
+
+.hero .profile-photo {
+    position: relative;
+    z-index: 2;
+}
+
+.hero .profile-photo {
+    outline: 3px solid #c084fc;
+    outline-offset: 8px;
+    animation: ninjaGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes ringPulse {
+    from {
+        outline-offset: 5px;
+        outline-color: #c084fc;
+    }
+    to {
+        outline-offset: 12px;
+        outline-color: #ff79aa;
+    }
+}
+/* ===== Rotating Naruto Energy Ring ===== */
+
+.profile-frame {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-frame::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(
+        #ff79aa,
+        #c084fc,
+        #ff9b54,
+        #c084fc,
+        #ff79aa
+    );
+    animation: energyRotate 4s linear infinite;
+}
+
+.profile-frame::after {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 50%;
+    background: #171326;
+}
+
+.profile-frame .profile-photo {
+    width: 190px;
+    height: 190px;
+    position: relative;
+    z-index: 2;
+    margin: 0;
+}
+
+@keyframes energyRotate {
+    to {
+        transform: rotate(360deg);
+    }
 }
